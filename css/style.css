@@ -1,0 +1,57 @@
+.home-section{
+    min-height: 100vh;
+    background-color: #F7ECDE;
+}
+.home-section .main-header{
+     font-family: "Pacifico", cursive;
+      font-weight: 500;
+      font-size:3.125rem ;
+      position: relative;
+      /* display: inline-block; */
+      width: 20%;
+      z-index: 1;   
+      margin: 0 auto; 
+}
+.home-section .main-header::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom:8%;
+  width: 100%;
+  height: 20px; 
+  background-color: #FEC260; 
+  z-index: -1;
+  transition: height 0.5s ease;
+}
+.home-section .main-header:hover::before{
+  height: 60%; 
+}
+.home-section .home-content{
+
+border-bottom: 3px dotted black;
+border-top: 3px dotted black;
+}
+.home-section .home-content .before-icon {
+   color:#40A55B;
+}
+.home-section .home-content .after-icon{
+    color:#B3AC49;
+}
+.home-content h2 span.one{
+  color: #47A55A;  
+}
+.home-content h2 span.two{
+  color: #76A853; 
+}
+.home-content h2 span.three{
+  color: #97AA4E; 
+}
+.home-content h2 span.four{
+  color: #ACAB4A; 
+}
+ .button-visit{
+  background-color: #9EB23B;
+ }
+ .button-visit:hover{
+  background-color: #8A9E23;
+ }

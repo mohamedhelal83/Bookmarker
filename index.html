@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="#">
+    <meta name="author" content="#">
+    
+    <title>Bookmark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap" rel="stylesheet">
+     <!-- sweet alert  -->
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.min.css"
+    rel="stylesheet">
+    <link rel="icon" href="images/bookmark1.ico" type="image/x-icon">
+    <!-- fontawosme  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap  -->
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- my style  -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- media query  -->
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+ 
+       <main>
+         <!-- start header section  -->
+        <header id="home" class="home-section">
+         <div class="container">
+        <div class="row">
+          <div class="col-md-12 my-5">
+            <div class="text-center">
+             <h1 class="my-1 py-2 text-center main-header">Bookmarker</h1>
+            </div>
+          
+          <div class="home-content my-5 py-5 d-flex justify-content-center align-items-center flex-column">
+            <h2 class=" h4">
+              <i class="fa-solid fa-bookmark before-icon mx-1"></i>
+             <span class="one">Bookmark</span>
+             <span class="two">your</span>
+             <span class="three">favorite</span>
+             <span class="four">sites</span>
+              <i class="fa-solid fa-bookmark after-icon mx-1"></i>
+            </h2>
+            <div class="w-100">
+              <label class="my-2" for="siteName">
+              <i class="fa-solid fa-book-bookmark "></i>
+              Site Name</label>      
+           <input type="text" oninput="validateForm(this)" class="form-control mb-2" id="siteName" placeholder="Bookmark Name"> 
+           <label class="my-2 align-content-start"  for="siteUrl">
+              <i class="fa-solid fa-link"></i>
+              Site URL</label>              
+           <input type="url" oninput="validateForm(this)" class="form-control" id="siteUrl" placeholder="Website URL"> 
+           <button id="addBtn"class="btn btn-danger my-3 px-5 mt-4 d-block mx-auto" >Submit</button> 
+            </div>
+            </div>
+            <table class=" table text-center bg-light">
+              <thead class="">
+                <tr>
+                <th>Index</th>
+                <th>Website Name</th>
+                <th>Visit</th>
+                <th>Delete</th>
+                </tr>
+                
+              </thead>
+              <tbody id="addRow">
+
+              </tbody>
+            </table>
+          </div>
+        </div>
+         </div>
+        </header>
+       <!-- end header section  -->
+       </main>
+      
+
+
+
+
+
+
+
+
+
+
+       <!-- sweet alert  -->
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.0/dist/sweetalert2.all.min.js">
+ </script>  
+<!-- bundle  -->
+ <script src="js/bootstrap.bundle.min.js"></script> 
+ <!-- index.js  -->
+ <script src="js/index.js"></script> 
+</body>
+</html>
